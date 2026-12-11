@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="andradite-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b5440" />
+      <stop offset="50%" stop-color="#0f382a" />
+      <stop offset="100%" stop-color="#071f17" />
+    </linearGradient>
+    <linearGradient id="leaf-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#e3ece7" stop-opacity="0.92" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#andradite-bg)" />
+  <path d="M 168 88 A 80 80 0 1 1 248 168 L 248 232 A 16 16 0 0 1 232 248 L 168 248 A 80 80 0 1 1 168 88 Z" fill="url(#leaf-fill)" />
+  <path d="M 344 88 A 80 80 0 1 1 344 248 L 280 248 A 16 16 0 0 1 264 232 L 264 168 A 80 80 0 1 1 344 88 Z" fill="url(#leaf-fill)" />
+  <path d="M 168 264 L 232 264 A 16 16 0 0 1 248 280 L 248 344 A 80 80 0 1 1 168 264 Z" fill="url(#leaf-fill)" />
+  <path d="M 280 264 L 344 264 A 80 80 0 1 1 264 344 L 264 280 A 16 16 0 0 1 280 264 Z" fill="url(#leaf-fill)" />
+  <circle cx="256" cy="256" r="24" fill="#0f382a" />
+  <circle cx="256" cy="256" r="9" fill="#d9e4de" />
+</svg>
